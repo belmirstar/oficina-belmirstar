@@ -40,14 +40,6 @@
     "texto": "Pedir reseña de Google a los clientes sin reseña (campaña 15% mar/mié, nunca condicionar el descuento a la reseña)"
   },
   {
-    "agente": "agenda",
-    "estado": "pendiente",
-    "fecha": "2026-12-06T12:25:00.000Z",
-    "id": 21,
-    "resultado": "",
-    "texto": "Mantener la agenda abierta y no avisar a Salama de citas (tiene Google Calendar)"
-  },
-  {
     "agente": "vigilante",
     "estado": "pendiente",
     "fecha": "2026-12-06T00:09:51.873Z",
@@ -78,5 +70,21 @@
     "id": 20,
     "resultado": "Borradores listos (post Google Business martes 8-dic). WhatsApp y win-back CANCELADOS por Salama: no mandar nada a clientes, solo captar nuevos con SEO. Falta tu OK para publicar el post.",
     "texto": "Agenda de Salama reabierta para el martes 8-dic-2026: llenar sus huecos (12:30, 13:15, 16:00, 16:45, 17:30, 18:15, 19:00, 19:45). Salama vuelve a trabajar el martes."
+  },
+  {
+    "agente": "agenda",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T12:25:00.000Z",
+    "id": 21,
+    "resultado": "",
+    "texto": "Mantener la agenda abierta y no avisar a Salama de citas (tiene Google Calendar)"
+  },
+  {
+    "agente": "capitan",
+    "estado": "en_curso",
+    "fecha": "2026-12-06T12:25:57.463Z",
+    "id": 22,
+    "resultado": "Verificado 6-dic 13:46: ficha Google OK (123 opiniones, 4,9, verificada). Yelp sigue pendiente de aprobación. Blog /blog/mejor-barberia-en-elche sigue recortado (solo H2 1. Fade, sin párrafos). /vip y /en/vip mantienen «Desde 50/70/100 €» en el cuerpo y sin Orihuela Costa. Blog y VIP añadidos al mensaje a DinoLabs (pendiente que Salama lo envíe por WhatsApp).",
+    "texto": "Objetivo SEO: subir la cuenta y aparecer en los primeros en Google para 'barbería Elche'. Arreglar paso a paso lo que quedó pendiente de ayer: revisar Yelp (¿aprobado?), ficha de Google, blog y páginas VIP. Solo captar clientes NUEVOS para que vayan a belmirstar.com y escojan al barbero que quieran. Nada a clientes actuales."
   }
 ]
