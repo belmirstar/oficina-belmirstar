@@ -5982,6 +5982,24 @@ three/build/three.module.js:
       order.state = "doing"; order.since = Date.now();
       addLog("<b>"+esc(a.name)+"</b> puso en marcha: «"+esc(order.text)+"»");
       conscienceSweep(); // su propia conciencia deja la mesa en orden
+      // Poner en marcha también manda la orden a Muse: abre el correo ya
+      // escrito con la misma orden, igual que el formulario de «Dar una orden».
+      var startPayload = buildOrderPayload(a, order.text, order.prio);
+      lastOrderPayload = startPayload;
+      try {
+        var startMail = document.createElement("a");
+        startMail.href = "mailto:belmirstar@gmail.com?subject="+encodeURIComponent(startPayload.subject)+"&body="+encodeURIComponent(startPayload.body);
+        startMail.style.display = "none";
+        document.body.appendChild(startMail);
+        startMail.click();
+        document.body.removeChild(startMail);
+      } catch(e){}
+      var startMsg = document.getElementById("sentMsg");
+      if (startMsg){
+        startMsg.textContent = "Se abrió tu correo para enviar la orden a "+a.name+". La orden queda «en curso» en su mesa. El resultado llegará por WhatsApp y se verá aquí.";
+        startMsg.classList.add("show");
+        setTimeout(function(){ startMsg.classList.remove("show"); }, 9000);
+      }
     } else if (act==="tochief"){
       order.state = "review"; order.since = Date.now();
       addLog("<b>"+esc(a.name)+"</b> terminó su parte y lo mandó a <b>El Jefe</b>: «"+esc(order.text)+"»");
