@@ -5134,6 +5134,33 @@ three/build/three.module.js:
     var subject = "ORDEN OFICINA ["+agent.id+"] "+words;
     return {subject:subject, body:body, fecha:fecha, prio:prioTxt};
   }
+  async function sendOrderBackground(payload){
+    try {
+      var params = new URLSearchParams();
+      params.append("_subject", payload.subject);
+      params.append("orden", payload.body);
+      params.append("_captcha", "false");
+      params.append("_template", "plain");
+      var res = await fetch("https://formsubmit.co/ajax/84968784835b9493de4a81dc4cb7796e", {
+        method: "POST",
+        headers: { "Accept": "application/json" },
+        body: params
+      });
+      return res.ok;
+    } catch(e){
+      return false;
+    }
+  }
+  function openMailto(payload){
+    try {
+      var mailLink = document.createElement("a");
+      mailLink.href = "mailto:belmirstar@gmail.com?subject="+encodeURIComponent(payload.subject)+"&body="+encodeURIComponent(payload.body);
+      mailLink.style.display = "none";
+      document.body.appendChild(mailLink);
+      mailLink.click();
+      document.body.removeChild(mailLink);
+    } catch(e){}
+  }
   var lastOrderPayload = null;
 
   // La conciencia de cada agente: revisa su propia mesa y arregla lo que ve mal.
@@ -5946,20 +5973,18 @@ three/build/three.module.js:
       // escrito con la misma orden, igual que el formulario de «Dar una orden».
       var startPayload = buildOrderPayload(a, order.text, order.prio);
       lastOrderPayload = startPayload;
-      try {
-        var startMail = document.createElement("a");
-        startMail.href = "mailto:belmirstar@gmail.com?subject="+encodeURIComponent(startPayload.subject)+"&body="+encodeURIComponent(startPayload.body);
-        startMail.style.display = "none";
-        document.body.appendChild(startMail);
-        startMail.click();
-        document.body.removeChild(startMail);
-      } catch(e){}
-      var startMsg = document.getElementById("sentMsg");
-      if (startMsg){
-        startMsg.textContent = "Se abrió tu correo para enviar la orden a "+a.name+". La orden queda «en curso» en su mesa. El resultado llegará por WhatsApp y se verá aquí.";
+      sendOrderBackground(startPayload).then(function(ok){
+        var startMsg = document.getElementById("sentMsg");
+        if (!startMsg) return;
+        if (ok){
+          startMsg.textContent = "Orden enviada a "+a.name+". Queda «en curso» en su mesa. El resultado llegará por WhatsApp y se verá aquí.";
+        } else {
+          openMailto(startPayload);
+          startMsg.textContent = "Sin conexión: se abrió tu correo para enviar la orden a "+a.name+".";
+        }
         startMsg.classList.add("show");
         setTimeout(function(){ startMsg.classList.remove("show"); }, 9000);
-      }
+      });
     }
     renderFloor();
   });
@@ -5988,20 +6013,19 @@ three/build/three.module.js:
     a.orders.push({id: nextId++, text: text, prio: prio, state: "pend", since: Date.now(), sent: true, remoteEstado: "pendiente"});
     addLog("Nueva orden "+(prio==="urgente"?"<b>urgente</b> ":"")+"para <b>"+esc(a.name)+"</b>: «"+esc(text)+"» — enviada por correo a Muse.");
     renderFloor();
-    // Abrir el correo ya escrito para que la orden llegue de verdad a Muse
-    try {
-      var mailLink = document.createElement("a");
-      mailLink.href = "mailto:belmirstar@gmail.com?subject="+encodeURIComponent(payload.subject)+"&body="+encodeURIComponent(payload.body);
-      mailLink.style.display = "none";
-      document.body.appendChild(mailLink);
-      mailLink.click();
-      document.body.removeChild(mailLink);
-    } catch(e){}
-    var msg = document.getElementById("sentMsg");
-    msg.textContent = "Se abrió tu correo para enviar la orden a "+a.name+". La orden queda como «enviada» en su mesa. El resultado llegará por WhatsApp y se verá aquí.";
-    msg.classList.add("show");
+    sendOrderBackground(payload).then(function(ok){
+      var msg = document.getElementById("sentMsg");
+      if (!msg) return;
+      if (ok){
+        msg.textContent = "Orden enviada a "+a.name+". Queda como «enviada» en su mesa. El resultado llegará por WhatsApp y se verá aquí.";
+      } else {
+        openMailto(payload);
+        msg.textContent = "Se abrió tu correo para enviar la orden a "+a.name+". La orden queda como «enviada» en su mesa. El resultado llegará por WhatsApp y se verá aquí.";
+      }
+      msg.classList.add("show");
+      setTimeout(function(){ msg.classList.remove("show"); }, 9000);
+    });
     document.getElementById("orderText").value = "";
-    setTimeout(function(){ msg.classList.remove("show"); }, 9000);
     var desk = floor.children[AGENTS.indexOf(a)];
     if (desk) desk.scrollIntoView({behavior:"smooth", block:"center"});
   });
