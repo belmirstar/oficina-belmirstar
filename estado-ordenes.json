@@ -42,10 +42,10 @@
   {
     "agente": "agenda",
     "estado": "pendiente",
-    "fecha": "2026-12-06T00:09:50.772Z",
-    "id": 6,
+    "fecha": "2026-12-06T12:25:00.000Z",
+    "id": 21,
     "resultado": "",
-    "texto": "Mantener la agenda cerrada y no avisar a Salama de citas (tiene Google Calendar)"
+    "texto": "Mantener la agenda abierta y no avisar a Salama de citas (tiene Google Calendar)"
   },
   {
     "agente": "vigilante",
@@ -76,7 +76,7 @@
     "estado": "en_curso",
     "fecha": "2026-12-06T12:03:10.113Z",
     "id": 20,
-    "resultado": "Borradores listos (post Google Business + WhatsApp + win-back martes 8-dic). Sin envíos: Gmail con rate limit. Falta tu OK para publicar y re-verificar la lista win-back cuando Gmail se recupere.",
+    "resultado": "Borradores listos (post Google Business martes 8-dic). WhatsApp y win-back CANCELADOS por Salama: no mandar nada a clientes, solo captar nuevos con SEO. Falta tu OK para publicar el post.",
     "texto": "Agenda de Salama reabierta para el martes 8-dic-2026: llenar sus huecos (12:30, 13:15, 16:00, 16:45, 17:30, 18:15, 19:00, 19:45). Salama vuelve a trabajar el martes."
   }
 ]
