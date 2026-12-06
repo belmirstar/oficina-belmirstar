@@ -65,7 +65,7 @@
   },
   {
     "agente": "capitan",
-    "estado": "en_curso",
+    "estado": "pendiente",
     "fecha": "2026-12-06T12:03:10.113Z",
     "id": 20,
     "resultado": "Borradores listos (post Google Business martes 8-dic). WhatsApp y win-back CANCELADOS por Salama: no mandar nada a clientes, solo captar nuevos con SEO. Falta tu OK para publicar el post.",
@@ -86,5 +86,13 @@
     "id": 22,
     "resultado": "Verificado 6-dic 13:46: ficha Google OK (123 opiniones, 4,9, verificada). Yelp sigue pendiente de aprobación. Blog /blog/mejor-barberia-en-elche sigue recortado (solo H2 1. Fade, sin párrafos). /vip y /en/vip mantienen «Desde 50/70/100 €» en el cuerpo y sin Orihuela Costa. Blog y VIP añadidos al mensaje a DinoLabs (pendiente que Salama lo envíe por WhatsApp).",
     "texto": "Objetivo SEO: subir la cuenta y aparecer en los primeros en Google para 'barbería Elche'. Arreglar paso a paso lo que quedó pendiente de ayer: revisar Yelp (¿aprobado?), ficha de Google, blog y páginas VIP. Solo captar clientes NUEVOS para que vayan a belmirstar.com y escojan al barbero que quieran. Nada a clientes actuales."
+  },
+  {
+    "agente": "vigilante",
+    "estado": "hecho",
+    "fecha": "2026-12-06T12:53:32.105Z",
+    "id": 23,
+    "resultado": "LINK-USDC = 7,623 USDC (OKX, 2026-12-06 13:53 CET; rango 24 h 6,861–7,675). Sigue por debajo de 10,60 y del rango 10,93–12,90: sin aviso. Prueba FormSubmit verificada: la orden llegó por email (submissions@formsubmit.co, en spam) y se ejecutó.",
+    "texto": "PRUEBA FORMSUBMIT: precio LINK-USDC en OKX"
   }
 ]
