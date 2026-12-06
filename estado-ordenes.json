@@ -1,1 +1,82 @@
-[{"agente":"letrado","estado":"pendiente","fecha":"2026-12-06T00:09:44.914Z","id":1,"resultado":"","texto":"Pedir el expediente íntegro de la multa DGT (030066854177) a Tráfico de Alicante para quitársela, no fraccionarla"},{"agente":"capitan","estado":"pendiente","fecha":"2026-12-06T00:09:46.174Z","id":2,"resultado":"","texto":"Conseguir más clientes: objetivo 10 al día para Salama (ahora 10 o menos en toda la semana)"},{"agente":"contable","estado":"pendiente","fecha":"2026-12-06T00:09:47.268Z","id":3,"resultado":"","texto":"Dar de baja el epígrafe Glovo 849.5 con el modelo 036 (autorizado por Salama)"},{"agente":"social","estado":"pendiente","fecha":"2026-12-06T00:09:48.402Z","id":4,"resultado":"","texto":"Seguir el plan de prensa para el verificado gratis de Instagram (26 medios, faltan los datos de Salama)"},{"agente":"guardian","estado":"pendiente","fecha":"2026-12-06T00:09:49.525Z","id":5,"resultado":"","texto":"Pedir reseña de Google a los clientes sin reseña (campaña 15% mar/mié, nunca condicionar el descuento a la reseña)"},{"agente":"agenda","estado":"pendiente","fecha":"2026-12-06T00:09:50.772Z","id":6,"resultado":"","texto":"Mantener la agenda cerrada y no avisar a Salama de citas (tiene Google Calendar)"},{"agente":"vigilante","estado":"pendiente","fecha":"2026-12-06T00:09:51.873Z","id":7,"resultado":"","texto":"Vigilar LINK: avisar solo si toca 10,60 o 13,20 o sale bruscamente del rango 10,93-12,90"},{"agente":"fidelidad","estado":"pendiente","fecha":"2026-12-06T00:09:53.034Z","id":8,"resultado":"","texto":"Tener lista la tarjeta de fidelización 10 cortes = 1 gratis (digital gratis prioritario)"},{"agente":"vigilante","estado":"hecho","fecha":"2026-12-06T11:24:00.033Z","id":19,"resultado":"LINK-USDC = 7,453 USDC (OKX, 2026-12-06 12:24 CET; rango 24 h 6,861–7,493). Sigue por debajo de 10,60 y del rango 10,93–12,90: sin aviso.","texto":"Precio LINK-USDC en OKX"}]
+[
+  {
+    "agente": "letrado",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:44.914Z",
+    "id": 1,
+    "resultado": "",
+    "texto": "Pedir el expediente íntegro de la multa DGT (030066854177) a Tráfico de Alicante para quitársela, no fraccionarla"
+  },
+  {
+    "agente": "capitan",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:46.174Z",
+    "id": 2,
+    "resultado": "",
+    "texto": "Conseguir más clientes: objetivo 10 al día para Salama (ahora 10 o menos en toda la semana)"
+  },
+  {
+    "agente": "contable",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:47.268Z",
+    "id": 3,
+    "resultado": "",
+    "texto": "Dar de baja el epígrafe Glovo 849.5 con el modelo 036 (autorizado por Salama)"
+  },
+  {
+    "agente": "social",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:48.402Z",
+    "id": 4,
+    "resultado": "",
+    "texto": "Seguir el plan de prensa para el verificado gratis de Instagram (26 medios, faltan los datos de Salama)"
+  },
+  {
+    "agente": "guardian",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:49.525Z",
+    "id": 5,
+    "resultado": "",
+    "texto": "Pedir reseña de Google a los clientes sin reseña (campaña 15% mar/mié, nunca condicionar el descuento a la reseña)"
+  },
+  {
+    "agente": "agenda",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:50.772Z",
+    "id": 6,
+    "resultado": "",
+    "texto": "Mantener la agenda cerrada y no avisar a Salama de citas (tiene Google Calendar)"
+  },
+  {
+    "agente": "vigilante",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:51.873Z",
+    "id": 7,
+    "resultado": "",
+    "texto": "Vigilar LINK: avisar solo si toca 10,60 o 13,20 o sale bruscamente del rango 10,93-12,90"
+  },
+  {
+    "agente": "fidelidad",
+    "estado": "pendiente",
+    "fecha": "2026-12-06T00:09:53.034Z",
+    "id": 8,
+    "resultado": "",
+    "texto": "Tener lista la tarjeta de fidelización 10 cortes = 1 gratis (digital gratis prioritario)"
+  },
+  {
+    "agente": "vigilante",
+    "estado": "hecho",
+    "fecha": "2026-12-06T11:24:00.033Z",
+    "id": 19,
+    "resultado": "LINK-USDC = 7,453 USDC (OKX, 2026-12-06 12:24 CET; rango 24 h 6,861–7,493). Sigue por debajo de 10,60 y del rango 10,93–12,90: sin aviso.",
+    "texto": "Precio LINK-USDC en OKX"
+  },
+  {
+    "agente": "capitan",
+    "estado": "en_curso",
+    "fecha": "2026-12-06T12:03:10.113Z",
+    "id": 20,
+    "resultado": "Borradores listos (post Google Business + WhatsApp + win-back martes 8-dic). Sin envíos: Gmail con rate limit. Falta tu OK para publicar y re-verificar la lista win-back cuando Gmail se recupere.",
+    "texto": "Agenda de Salama reabierta para el martes 8-dic-2026: llenar sus huecos (12:30, 13:15, 16:00, 16:45, 17:30, 18:15, 19:00, 19:45). Salama vuelve a trabajar el martes."
+  }
+]
