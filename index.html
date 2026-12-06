@@ -119,7 +119,6 @@
   button.ghost{background:transparent}
   .empty{font-size:13px;color:var(--ink2);font-style:italic}
   .st.review{color:var(--amber)}
-  .st.bossok{color:var(--gold)}
   button.goldb{background:var(--gold);border-color:var(--gold);color:#fff}
   @media (prefers-color-scheme: dark){button.goldb{color:#191510}}
 
@@ -212,26 +211,14 @@
     <div class="stats" id="stats"></div>
     <div class="firewall">
       <span class="dot work" aria-hidden="true"></span>
-      <div>Todos en su mesa y a lo suyo: los ves trabajar en la <b>oficina 3D</b> de más abajo. Cada trabajo pasa por <b>El Jefe</b> y se cierra solo con <b>tu sí final</b>. El <b>cortafuegos</b> de El Corrector tiene su panel justo aquí debajo.</div>
+      <div>Todos en su mesa y a lo suyo: los ves trabajar en la <b>oficina 3D</b> de más abajo. Cada orden se manda por <b>correo</b>, <b>Muse</b> la hace de verdad y el resultado te llega por <b>WhatsApp</b> y se ve en la mesa del agente. El <b>cortafuegos</b> de El Corrector está <b>siempre activo</b>: su panel está justo aquí debajo.</div>
     </div>
   </header>
 
   <h2 class="sec" id="cortafuegos">El Cortafuegos</h2>
-  <p class="secsub">Actívalo y El Corrector vigila las mesas: lo raro va a la zona de revisión, cada arreglo deja una lección y, al tercer fallo, el agente es despedido.</p>
+  <p class="secsub">El Corrector vigila siempre en la oficina de verdad: no hay interruptor ni panel que activar en esta página.</p>
   <section class="fw" aria-label="Panel del cortafuegos">
-    <div class="fw-top">
-      <div class="fw-state"><span class="dot fired" id="fwDot" aria-hidden="true"></span><div><b id="fwStateTxt">Cortafuegos APAGADO</b><div class="fw-sub" id="fwSub"></div></div></div>
-      <button type="button" id="fwToggle" class="goldb">Activar el cortafuegos</button>
-    </div>
-    <div class="fw-actions">
-      <button type="button" id="fwScan" class="small">Pasar el cortafuegos ahora</button>
-      <span class="fw-counts" id="fwCounts"></span>
-    </div>
-    <div class="sent" id="fwNote" role="status"></div>
-    <h3 class="fw-h">Zona de revisión — lo raro que ha detectado</h3>
-    <div id="fwReview"></div>
-    <h3 class="fw-h">Lecciones aprendidas de los errores</h3>
-    <div id="fwLessons"></div>
+    <div class="fw-state"><span class="dot work" aria-hidden="true"></span><div><b>Cortafuegos siempre activo</b><div class="fw-sub">El cortafuegos está siempre activo. El Corrector vigila las mesas en la oficina de verdad: frena las órdenes repetidas, devuelve a la cola las que se atascan y al tercer fallo retira al agente. No tiene interruptor: está siempre de guardia.</div></div></div>
   </section>
 
   <h2 class="sec">La oficina en 3D</h2>
@@ -244,14 +231,14 @@
   </section>
 
   <h2 class="sec">Cada agente en su mesa</h2>
-  <p class="secsub">Todas las mesas funcionan igual: la orden entra, se pone en marcha, pasa por El Jefe y se cierra con tu sí final.</p>
+  <p class="secsub">Todas las mesas funcionan igual: la orden se manda por correo, Muse la hace de verdad y el resultado te llega por WhatsApp y se ve en la mesa del agente.</p>
   <section class="floor" id="floor" aria-label="Agentes de la oficina"></section>
 
   <h2 class="sec">Dar una orden</h2>
-  <p class="secsub">Elige al agente, escribe la orden y dale a enviar: aparece al momento en su mesa y en el movimiento de la oficina.</p>
+  <p class="secsub">Elige al agente, escribe la orden y dale a enviar: al enviar se abre tu correo con la orden ya escrita; al mandarlo, Muse la recoge y la hace, y el resultado te llega por WhatsApp.</p>
   <section class="orderbox" aria-label="Dar una orden">
     <h2>Nueva orden</h2>
-    <p>La orden entra en la cola del agente elegido, en el orden en que la mandas.</p>
+    <p>Al enviar se abre tu correo con la orden ya escrita para Muse. Una orden ya enviada solo se puede quitar diciéndoselo a Muse por WhatsApp.</p>
     <form id="orderForm">
       <label for="agentSel">¿Para qué agente?</label>
       <select id="agentSel" required></select>
@@ -4969,7 +4956,7 @@ three/build/three.module.js:
             "Reclamación Bolt ya enviada a paris@bolt.eu el 3-dic: si no pagan en 14 días, mediación ANM y SignalConso.",
             "Nada se firma ni se paga sin enseñártelo antes."],
       orders:[
-        {id:1, text:"Pedir el expediente íntegro de la multa DGT 030066854177 en Alicante para quitársela, no fraccionarla.", prio:"urgente", state:"pend"}
+        {id:1, text:"Pedir el expediente íntegro de la multa DGT (030066854177) a Tráfico de Alicante para quitársela, no fraccionarla", prio:"urgente", state:"pend"}
       ]
     },
     {
@@ -4980,7 +4967,7 @@ three/build/three.module.js:
             "Salir primero en Google para «barbería Elche» y «barbero a domicilio» en Costa Blanca.",
             "En las páginas VIP no se ponen precios: el contacto es por WhatsApp."],
       orders:[
-        {id:2, text:"Conseguir más clientes: objetivo 10 al día. Revisar la ficha de Google y las páginas VIP.", prio:"urgente", state:"pend"}
+        {id:2, text:"Conseguir más clientes: objetivo 10 al día para Salama (ahora 10 o menos en toda la semana)", prio:"urgente", state:"pend"}
       ]
     },
     {
@@ -4992,7 +4979,7 @@ three/build/three.module.js:
             "Aplazamiento de la Seguridad Social (nov + dic, 453,28 €): pedirlo a principios de enero 2027.",
             "Modelos 303 y 130 del 3T ya presentados; el 115 del 3T quedó sin presentar."],
       orders:[
-        {id:3, text:"Dar de baja el epígrafe de Glovo 849.5 con el modelo 036.", prio:"normal", state:"pend"}
+        {id:3, text:"Dar de baja el epígrafe Glovo 849.5 con el modelo 036 (autorizado por Salama)", prio:"normal", state:"pend"}
       ]
     },
     {
@@ -5004,7 +4991,7 @@ three/build/three.module.js:
             "Clientes con publicación verificada: Farruko, Lunay, Blessd, Héctor Fort, Javi Martínez, De La Ghetto, Elías Benali. Anuel AA no se nombra en prensa sin foto.",
             "Nada se publica sin tu OK: el marketing semanal necesita tu aprobación."],
       orders:[
-        {id:4, text:"Plan de prensa para el verificado gratis: 26 medios de Elche y Alicante, primero los locales.", prio:"normal", state:"pend"}
+        {id:4, text:"Seguir el plan de prensa para el verificado gratis de Instagram (26 medios, faltan los datos de Salama)", prio:"normal", state:"pend"}
       ]
     },
     {
@@ -5015,18 +5002,18 @@ three/build/three.module.js:
             "El 15 % de descuento (martes y miércoles) NUNCA se condiciona a dejar reseña: Google lo prohíbe.",
             "La ficha ya está verificada y completa: 123 opiniones, todas respondidas."],
       orders:[
-        {id:5, text:"Seguir pidiendo reseñas a los clientes tras su cita y responder todas las que entren.", prio:"normal", state:"pend"}
+        {id:5, text:"Pedir reseña de Google a los clientes sin reseña (campaña 15% mar/mié, nunca condicionar el descuento a la reseña)", prio:"normal", state:"pend"}
       ]
     },
     {
       id:"agenda", name:"La Agenda", initials:"LA", role:"Citas y reservas",
-      mind:"Si una cita choca con tu cierre, la aparto sin avisarte de más.", think:"Tu agenda, cerrada y tranquila.",
-      now:"Mantener tu agenda personal cerrada hasta el 31-dic-2027, como pediste.",
-      keys:["Agenda de Salama CERRADA del 30-nov-2026 al 31-dic-2027 («Vacaciones en París»); solo se reabre si tú lo dices.",
-            "Mientras esté cerrada: no avisar de citas a Salama.",
+      mind:"Si una cita choca con algo, la recoloco y te lo dejo claro en tu calendario.", think:"Tu agenda, reabierta y al día.",
+      now:"Tu agenda está reabierta desde el 6-dic-2026: vuelves a trabajar el martes 8-dic-2026.",
+      keys:["Agenda de Salama REABIERTA el 6-dic-2026: el cierre «Vacaciones en París» se quitó y vuelves a trabajar el martes 8-dic-2026.",
+            "Las citas se ven en belmirstar.com/#reservar y en tu Google Calendar.",
             "Reservas del local: online sin depósito en belmirstar.com o por WhatsApp."],
       orders:[
-        {id:6, text:"Mantener la agenda cerrada y no avisar de citas hasta nueva orden de Salama.", prio:"normal", state:"pend"}
+        {id:6, text:"Mantener la agenda cerrada y no avisar a Salama de citas (tiene Google Calendar)", prio:"normal", state:"pend"}
       ]
     },
     {
@@ -5037,7 +5024,7 @@ three/build/three.module.js:
             "Rango del bot: 10,93–12,90 · SL 10,60 · TP 13,20 · capital 325,69 USDC. Parada manual: la decides tú.",
             "TRUMP y DOGE: olvidados por tu orden. No se habla de ellos ni se toca nada."],
       orders:[
-        {id:7, text:"Vigilar LINK cada hora y avisar solo si toca 10,60 o 13,20.", prio:"normal", state:"pend"}
+        {id:7, text:"Vigilar LINK: avisar solo si toca 10,60 o 13,20 o sale bruscamente del rango 10,93-12,90", prio:"normal", state:"pend"}
       ]
     },
     {
@@ -5048,29 +5035,29 @@ three/build/three.module.js:
             "El barbero cobra su comisión igual en el corte gratis: lo asume Salama.",
             "Presupuesto cero: digital gratis primero (BonusQR), física solo casera o promo real."],
       orders:[
-        {id:8, text:"Llevar la cuenta de la tarjeta 10 = 1 gratis de cada cliente, sin mezclar física y digital.", prio:"normal", state:"pend"}
+        {id:8, text:"Tener lista la tarjeta de fidelización 10 cortes = 1 gratis (digital gratis prioritario)", prio:"normal", state:"pend"}
       ]
     },
     {
       id:"corrector", name:"El Corrector", initials:"CO", role:"Cortafuegos — arregla los fallos solo",
       mind:"Si a cualquier conciencia se le escapa un fallo, lo corrijo yo y lo firmo.", think:"¿Algún fallo por ahí? Lo arreglo.",
       now:"Vigilar que cada conciencia haga su trabajo y corregir lo que se le escape a cualquiera.",
-      keys:["Si a la conciencia de un agente se le escapa un fallo, lo corrige él y lo firma.",
-            "El cortafuegos se activa en su panel: detecta lo raro, lo manda a la zona de revisión, aprende de cada error y, al tercer fallo confirmado de un agente, lo despide.",
+      keys:["Si a la conciencia de un agente se le escapa un fallo, lo corrige él en la oficina de verdad.",
+            "El cortafuegos está siempre activo, sin interruptor: vigila las mesas en la oficina de verdad.",
             "La misma orden viva no entra dos veces en la misma mesa: la repetida se frena.",
             "Ningún agente trabaja en dos órdenes a la vez: la que sobra vuelve a la cola, sin perderse.",
             "Si pones en marcha otra orden de la misma mesa, la anterior vuelve sola a la cola.",
-            "Todo lo que arregla queda firmado por él en el Movimiento de la oficina."],
+            "Todo lo que corrige queda anotado en el registro de la oficina."],
       orders:[
         {id:9, text:"Pasar el cortafuegos por todas las mesas y dejar firmado en el Movimiento lo que corrija.", prio:"normal", state:"pend"}
       ]
     },
     {
-      id:"jefe", name:"El Jefe", initials:"EJ", role:"Jefe de la oficina — da el penúltimo sí",
-      mind:"Yo doy el penúltimo sí de cada trabajo. El último lo da siempre Salama: sin su sí, nada se cierra.", think:"El último sí lo da Salama.",
-      now:"Revisar lo que le mandan los agentes y dar el penúltimo sí. El último sí es tuyo.",
-      keys:["Ningún trabajo se da por hecho sin pasar antes por su mesa.",
-            "Su sí es el penúltimo: después de él, todo espera tu sí final.",
+      id:"jefe", name:"El Jefe", initials:"EJ", role:"Jefe de la oficina — coordina el trabajo",
+      mind:"Yo coordino la oficina: cada orden se hace de verdad y el resultado le llega a Salama por WhatsApp.", think:"A coordinar la oficina.",
+      now:"Coordinar la oficina: cada orden se hace de verdad y el resultado te llega por WhatsApp y se ve en su mesa.",
+      keys:["Coordina la oficina: reparte y sigue el trabajo de cada agente.",
+            "Cada orden se manda por correo, Muse la hace de verdad y el resultado te llega por WhatsApp y se ve en la mesa del agente.",
             "Si un trabajo no está a la altura, vuelve a la mesa del agente."],
       orders:[]
     },
@@ -5095,8 +5082,8 @@ three/build/three.module.js:
     {t:"01:09", txt:"<b>La Agenda</b> se le puso su orden: agenda cerrada, sin avisos de citas."},
     {t:"01:09", txt:"<b>El Vigilante</b> se le puso su orden: vigilar LINK (10,60 / 13,20)."},
     {t:"01:09", txt:"<b>Fidelidad</b> se le puso su orden: tarjeta 10 cortes = 1 gratis."},
-    {t:"01:11", txt:"<b>El Corrector</b> está de guardia: el cortafuegos espera a que lo actives en su panel, aquí arriba."},
-    {t:"01:12", txt:"<b>El Jefe</b> ocupó su despacho: dará el penúltimo sí de cada trabajo; el último lo da Salama."}
+    {t:"01:11", txt:"<b>El Corrector</b> está de guardia: el cortafuegos está siempre activo en la oficina de verdad."},
+    {t:"01:12", txt:"<b>El Jefe</b> ocupó su despacho: coordina la oficina; cada orden se hace de verdad y el resultado le llega a Salama por WhatsApp."}
   ];
 
   var nextId = 10;
@@ -5124,7 +5111,6 @@ three/build/three.module.js:
   function stateLabel(st){
     if (st==="doing") return "En curso";
     if (st==="review") return "Donde El Jefe";
-    if (st==="bossok") return "Esperando tu sí final";
     if (st==="done") return "Hecha";
     return "Enviada";
   }
@@ -5181,7 +5167,7 @@ three/build/three.module.js:
       a.orders.forEach(function(o){
         if(o.state==="pend") pend++;
         if(o.state==="doing") doing++;
-        if(o.state==="bossok") fin++;
+        if(o.state==="done") fin++;
         if(o.prio==="urgente" && o.state!=="done") urg++;
       });
     });
@@ -5189,7 +5175,7 @@ three/build/three.module.js:
       '<div class="stat"><b>'+AGENTS.length+'</b>en su puesto (con El Jefe)</div>'+
       '<div class="stat"><b>'+doing+'</b>órdenes en marcha</div>'+
       '<div class="stat"><b>'+pend+'</b>órdenes enviadas</div>'+
-      '<div class="stat"><b>'+fin+'</b>esperando tu sí final</div>'+
+      '<div class="stat"><b>'+fin+'</b>hechas</div>'+
       '<div class="stat"><b>'+urg+'</b>urgentes abiertas</div>';
   }
 
@@ -5861,14 +5847,10 @@ three/build/three.module.js:
     floor.innerHTML = "";
     AGENTS.forEach(function(a){
       var desk = document.createElement("article");
-      desk.className = "desk" + (a.fired ? " fired" : "");
+      desk.className = "desk";
       var ordersHtml = "";
       if (a.id==="jefe"){
-        var revN=0, finN=0;
-        AGENTS.forEach(function(x){ x.orders.forEach(function(o){ if(o.state==="review") revN++; if(o.state==="bossok") finN++; }); });
-        ordersHtml = '<p class="empty">Por su mesa pasa el penúltimo sí de todos los trabajos. Ahora mismo: '+revN+' esperando su sí · '+finN+' esperando tu sí final.</p>';
-      } else if (a.fired){
-        ordersHtml = '<p class="empty">Está despedido: el cortafuegos le retiró las órdenes de la mesa al llegar a 3 fallos. Si quieres que vuelva, readmítelo con el botón de abajo y empieza de cero.</p>';
+        ordersHtml = '<p class="empty">El Jefe coordina la oficina: cada orden se hace de verdad y el resultado te llega por WhatsApp y se ve en su mesa.</p>';
       } else if (a.orders.length===0){
         ordersHtml = '<p class="empty">Sin órdenes ahora mismo. Dale una desde el formulario de abajo.</p>';
       } else {
@@ -5876,11 +5858,7 @@ three/build/three.module.js:
           var btns = "";
           var isReadonly = !!o.readonly;
           if (!isReadonly){
-            if (o.state==="pend") btns = '<button type="button" class="small" data-act="start" data-agent="'+a.id+'" data-oid="'+o.id+'">Poner en marcha</button>';
-            if (o.state==="doing") btns = '<button type="button" class="small" data-act="tochief" data-agent="'+a.id+'" data-oid="'+o.id+'">Terminado: mandar a El Jefe</button>';
-            if (o.state==="review") btns = '<button type="button" class="small" data-act="bossok" data-agent="'+a.id+'" data-oid="'+o.id+'">El Jefe da su sí</button>';
-            if (o.state==="bossok") btns = '<button type="button" class="small goldb" data-act="finalok" data-agent="'+a.id+'" data-oid="'+o.id+'">Dar mi sí final</button>';
-            if (o.state!=="done") btns += ' <button type="button" class="small ghost" data-act="del" data-agent="'+a.id+'" data-oid="'+o.id+'">Quitar</button>';
+            if (o.state==="pend" && !o.sent) btns = '<button type="button" class="small" data-act="start" data-agent="'+a.id+'" data-oid="'+o.id+'">Poner en marcha</button>';
           }
           var rl = remoteLabel(o);
           var stTxt2 = rl ? rl.txt : stateLabel(o.state);
@@ -5900,27 +5878,19 @@ three/build/three.module.js:
       var hasDoing = a.orders.some(function(o){ return o.state==="doing"; });
       var stDot = hasDoing ? "work" : "post";
       var stTxt = hasDoing ? "Con una orden en marcha" : "En su puesto";
-      if (a.fired){ stDot = "fired"; stTxt = "Despedido por el cortafuegos"; }
-      var fallosHtml = "";
-      if (a.id==="corrector") fallosHtml = '<div class="fallos">Es el cortafuegos: vigila a los demás; a él no se le despide.</div>';
-      else if (a.id!=="jefe") fallosHtml = '<div class="fallos'+(a.fallos>=2 && !a.fired ? " bad" : "")+'">Fallos confirmados por el cortafuegos: <b>'+a.fallos+' de 3</b>'+(a.fired ? " — despedido." : " — al tercero, despido.")+'</div>';
       desk.innerHTML =
         '<div class="desk-head"><div class="avatar" aria-hidden="true">'+a.initials+'</div>'+
         '<div><h3>'+esc(a.name)+'</h3><div class="role">'+esc(a.role)+'</div></div></div>'+
         '<div class="statusline"><span class="dot '+stDot+'"></span>'+stTxt+'</div>'+
         '<div class="now"><span class="lbl">Su encargo</span>'+esc(a.now)+'</div>'+
-        fallosHtml+
         '<details class="keys"><summary>Sus claves — lo que no se le puede pasar</summary><ul>'+keysHtml+'</ul></details>'+
         '<div class="orders">'+ordersHtml+'</div>'+
-        (a.id==="jefe" ? '' : a.fired
-          ? '<button type="button" class="primary" data-readmit="'+a.id+'">Readmitir a '+esc(a.name)+' (fallos a cero)</button>'
-          : '<button type="button" class="primary" data-give="'+a.id+'">Dar una orden a '+esc(a.name)+'</button>');
+        (a.id==="jefe" ? '' : '<button type="button" class="primary" data-give="'+a.id+'">Dar una orden a '+esc(a.name)+'</button>');
       floor.appendChild(desk);
     });
     renderStats();
     renderScene();
     buildAgentOptions();
-    renderFirewall();
     if (window.__officeSync) window.__officeSync();
   }
 
@@ -5934,18 +5904,18 @@ three/build/three.module.js:
     renderLog();
   }
 
-  // Selector de agentes (a El Jefe no se le dan órdenes, y a un despedido tampoco)
+  // Selector de agentes (a El Jefe no se le dan órdenes)
   function buildAgentOptions(){
     var cur = agentSel.value;
     agentSel.innerHTML = "";
     AGENTS.forEach(function(a){
-      if (a.id==="jefe" || a.fired) return;
+      if (a.id==="jefe") return;
       var opt = document.createElement("option");
       opt.value = a.id; opt.textContent = a.name+" — "+a.role;
       agentSel.appendChild(opt);
     });
     var ca = agentById(cur);
-    if (ca && !ca.fired && ca.id!=="jefe") agentSel.value = cur;
+    if (ca && ca.id!=="jefe") agentSel.value = cur;
   }
   buildAgentOptions();
 
@@ -5953,16 +5923,6 @@ three/build/three.module.js:
   floor.addEventListener("click", function(ev){
     var t = ev.target;
     if (!(t instanceof HTMLElement)) return;
-    var readmit = t.getAttribute("data-readmit");
-    if (readmit){
-      var ra = agentById(readmit);
-      if (ra){
-        ra.fired = false; ra.fallos = 0;
-        addLog("<b>"+esc(ra.name)+"</b> ha sido readmitido: vuelve a su mesa con los fallos a cero. Que no se repita.");
-        renderFloor();
-      }
-      return;
-    }
     var give = t.getAttribute("data-give");
     if (give){
       agentSel.value = give;
@@ -5979,7 +5939,7 @@ three/build/three.module.js:
     a.orders.forEach(function(o){ if(o.id===oid) order=o; });
     if (!order) return;
     if (act==="start"){
-      order.state = "doing"; order.since = Date.now();
+      order.state = "doing"; order.since = Date.now(); order.sent = true;
       addLog("<b>"+esc(a.name)+"</b> puso en marcha: «"+esc(order.text)+"»");
       conscienceSweep(); // su propia conciencia deja la mesa en orden
       // Poner en marcha también manda la orden a Muse: abre el correo ya
@@ -6000,18 +5960,6 @@ three/build/three.module.js:
         startMsg.classList.add("show");
         setTimeout(function(){ startMsg.classList.remove("show"); }, 9000);
       }
-    } else if (act==="tochief"){
-      order.state = "review"; order.since = Date.now();
-      addLog("<b>"+esc(a.name)+"</b> terminó su parte y lo mandó a <b>El Jefe</b>: «"+esc(order.text)+"»");
-    } else if (act==="bossok"){
-      order.state = "bossok";
-      addLog("<b>El Jefe</b> dio su sí (el penúltimo) al trabajo de <b>"+esc(a.name)+"</b>: «"+esc(order.text)+"». Falta tu sí final.");
-    } else if (act==="finalok"){
-      order.state = "done";
-      addLog("Tú diste el <b>sí final</b>: «"+esc(order.text)+"» de <b>"+esc(a.name)+"</b> queda hecho.");
-    } else if (act==="del"){
-      a.orders = a.orders.filter(function(o){ return o.id!==oid; });
-      addLog("Orden retirada de la mesa de <b>"+esc(a.name)+"</b>: «"+esc(order.text)+"»");
     }
     renderFloor();
   });
@@ -6022,13 +5970,6 @@ three/build/three.module.js:
     var a = agentById(agentSel.value);
     var text = document.getElementById("orderText").value.trim();
     if (!a || !text) return;
-    if (a.fired){
-      var fm = document.getElementById("sentMsg");
-      fm.textContent = a.name+" está despedido por el cortafuegos. Readmítelo desde su mesa si quieres que vuelva.";
-      fm.classList.add("show");
-      setTimeout(function(){ fm.classList.remove("show"); }, 6000);
-      return;
-    }
     var prio = document.querySelector('input[name="prio"]:checked').value;
     // La conciencia del propio agente: la misma orden viva no entra dos veces en su mesa.
     var dup = a.orders.some(function(o){ return o.state!=="done" && o.text.toLowerCase()===text.toLowerCase(); });
@@ -6044,7 +5985,7 @@ three/build/three.module.js:
     }
     var payload = buildOrderPayload(a, text, prio);
     lastOrderPayload = payload;
-    a.orders.push({id: nextId++, text: text, prio: prio, state: "pend", since: Date.now(), remoteEstado: "pendiente"});
+    a.orders.push({id: nextId++, text: text, prio: prio, state: "pend", since: Date.now(), sent: true, remoteEstado: "pendiente"});
     addLog("Nueva orden "+(prio==="urgente"?"<b>urgente</b> ":"")+"para <b>"+esc(a.name)+"</b>: «"+esc(text)+"» — enviada por correo a Muse.");
     renderFloor();
     // Abrir el correo ya escrito para que la orden llegue de verdad a Muse
@@ -6190,188 +6131,6 @@ three/build/three.module.js:
   setTimeout(syncEstadoOrdenes, 800);
   setInterval(syncEstadoOrdenes, 60000);
 
-  /* ================= EL CORTAFUEGOS =================
-     El Corrector vigila todas las mesas cuando está activado: detecta cosas
-     raras, las manda a la zona de revisión, aprende de cada error y despide
-     al agente que llega a 3 fallos confirmados. */
-  var FW = {
-    on: false, detections: 0, fixes: 0, dismissed: 0,
-    review: [], lessons: [], flagged: {}, nextRid: 1,
-    state: { on: false, alertAt: 0 }
-  };
-  window.__fwState = FW.state;
-  var FW_URGENT_MS = 30000; // una orden urgente esperando más de 30 s ya es cosa rara
-
-  function fwDetect(a, type, order, desc){
-    var key = type + ":" + a.id + ":" + (order ? order.id : "-");
-    for (var i = 0; i < FW.review.length; i++) if (FW.review[i].key === key) return;
-    var last = FW.flagged[key];
-    if (last && Date.now() - last < 90000) return;
-    FW.flagged[key] = Date.now();
-    FW.detections++;
-    FW.review.push({ rid: FW.nextRid++, key: key, agentId: a.id, type: type, oid: order ? order.id : null, desc: desc, t: nowTime() });
-    FW.state.alertAt = Date.now();
-    addLog("<b>El Corrector</b> (cortafuegos) detectó algo raro en la mesa de <b>" + esc(a.name) + "</b>: " + esc(desc) + " Queda en la zona de revisión, arriba.");
-  }
-
-  function firewallSweep(){
-    if (!FW.on) return;
-    AGENTS.forEach(function(a){
-      if (a.id === "jefe" || a.id === "corrector" || a.fired) return;
-      var seen = {};
-      a.orders.forEach(function(o){
-        if (o.state === "done") return;
-        var k = o.text.toLowerCase();
-        if (seen[k]) fwDetect(a, "dup", o, "la misma orden aparece dos veces viva en su mesa: «" + o.text + "»");
-        seen[k] = true;
-      });
-      var pend = a.orders.filter(function(o){ return o.state === "pend"; });
-      pend.forEach(function(o){
-        if (o.prio === "urgente" && o.since && Date.now() - o.since > FW_URGENT_MS){
-          fwDetect(a, "urgent", o, "una orden URGENTE lleva esperando sin ponerse en marcha: «" + o.text + "»");
-        }
-      });
-      if (pend.length >= 3){
-        fwDetect(a, "pile", null, "tiene " + pend.length + " órdenes en espera acumuladas en su mesa, más de lo que una mesa puede llevar");
-      }
-    });
-    renderFirewall();
-  }
-
-  function fwLessonFor(type){
-    if (type === "dup") return "la misma orden no se acepta dos veces en su mesa";
-    if (type === "urgent") return "lo urgente se pone en marcha enseguida, no se deja esperando";
-    if (type === "pile") return "no acumular órdenes en espera: la que sobra pasa a custodia de El Corrector";
-    return "a estar más atento a su mesa";
-  }
-
-  function fwFix(item){
-    var a = agentById(item.agentId);
-    if (!a) return;
-    if (item.type === "dup"){
-      var seen = {};
-      a.orders = a.orders.filter(function(o){
-        if (o.state === "done") return true;
-        var k = o.text.toLowerCase();
-        if (seen[k] && o.id === item.oid) return false;
-        seen[k] = true; return true;
-      });
-    } else if (item.type === "urgent"){
-      var ord = null;
-      a.orders.forEach(function(o){ if (o.id === item.oid) ord = o; });
-      if (ord && ord.state === "pend"){
-        a.orders.forEach(function(o){ if (o.state === "doing"){ o.state = "pend"; o.since = Date.now(); } });
-        ord.state = "doing"; ord.since = Date.now();
-      }
-    } else if (item.type === "pile"){
-      var pend = a.orders.filter(function(o){ return o.state === "pend"; });
-      if (pend.length){
-        var mv = pend[pend.length - 1];
-        a.orders = a.orders.filter(function(o){ return o.id !== mv.id; });
-        var cor = agentById("corrector");
-        if (cor) cor.orders.push(mv);
-      }
-    }
-    FW.review = FW.review.filter(function(r){ return r.rid !== item.rid; });
-    FW.fixes++;
-    a.fallos++;
-    var lesson = fwLessonFor(item.type);
-    FW.lessons.unshift(a.name + " aprendió: " + lesson + ".");
-    addLog("<b>El Corrector</b> arregló lo de <b>" + esc(a.name) + "</b>: fallo confirmado, " + a.fallos + " de 3. Lección aprendida: " + esc(lesson) + ".");
-    if (a.fallos >= 3 && !a.fired){
-      a.fired = true;
-      var abiertas = a.orders.filter(function(o){ return o.state !== "done"; }).length;
-      a.orders = a.orders.filter(function(o){ return o.state === "done"; });
-      FW.review = FW.review.filter(function(r){ return r.agentId !== a.id; });
-      addLog("<b>DESPIDO:</b> <b>" + esc(a.name) + "</b> llegó a 3 fallos y El Corrector lo despide. Sus " + abiertas + " órdenes abiertas se retiran de su mesa. Puedes readmitirlo desde su mesa cuando quieras.");
-    }
-    renderFloor();
-  }
-
-  function fwDismiss(item){
-    var a = agentById(item.agentId);
-    FW.review = FW.review.filter(function(r){ return r.rid !== item.rid; });
-    FW.dismissed++;
-    FW.lessons.unshift("El Corrector aprendió: no todo lo raro es un fallo (falso aviso en la mesa de " + (a ? a.name : "?") + ").");
-    addLog("<b>El Corrector</b> revisó lo de <b>" + esc(a ? a.name : "?") + "</b> y era un falso aviso: sin fallo. Lo apunta como lección para no repetir la falsa alarma.");
-    renderFirewall();
-  }
-
-  function renderFirewall(){
-    var dot = document.getElementById("fwDot");
-    if (!dot) return;
-    var st = document.getElementById("fwStateTxt");
-    var sub = document.getElementById("fwSub");
-    var tog = document.getElementById("fwToggle");
-    var counts = document.getElementById("fwCounts");
-    dot.className = "dot " + (FW.on ? "work" : "fired");
-    st.textContent = FW.on ? "Cortafuegos ACTIVADO" : "Cortafuegos APAGADO";
-    sub.textContent = FW.on
-      ? "El Corrector está vigilando todas las mesas ahora mismo: lo raro que detecte aparecerá en la zona de revisión de aquí abajo."
-      : "Ahora mismo nadie vigila: las cosas raras pasan sin que nadie las pare. Actívalo y El Corrector se pone a vigilar.";
-    tog.textContent = FW.on ? "Apagar el cortafuegos" : "Activar el cortafuegos";
-    counts.textContent = "Detecciones: " + FW.detections + " · Arreglos: " + FW.fixes + " · Falsos avisos: " + FW.dismissed + " · En revisión: " + FW.review.length;
-    var rv = document.getElementById("fwReview");
-    if (FW.review.length === 0){
-      rv.innerHTML = '<p class="empty">' + (FW.on ? "Nada raro por ahora: la zona de revisión está vacía." : "El cortafuegos está apagado: no hay nada en revisión. Actívalo y empezará a detectar.") + '</p>';
-    } else {
-      rv.innerHTML = "";
-      FW.review.forEach(function(r){
-        var a = agentById(r.agentId);
-        var div = document.createElement("div");
-        div.className = "fwitem";
-        div.innerHTML = '<div class="fwitem-t"><b>' + esc(a ? a.name : "?") + '</b> · detectado a las ' + r.t + '</div><div>' + esc(r.desc) + '</div>' +
-          '<div class="btns" style="margin-top:8px"><button type="button" class="small goldb" data-fw="fix" data-rid="' + r.rid + '">Arreglarlo (cuenta como fallo)</button>' +
-          '<button type="button" class="small ghost" data-fw="dismiss" data-rid="' + r.rid + '">Era un falso aviso</button></div>';
-        rv.appendChild(div);
-      });
-    }
-    var ls = document.getElementById("fwLessons");
-    ls.innerHTML = FW.lessons.length === 0
-      ? '<p class="empty">Todavía no hay lecciones: saldrán de lo que el cortafuegos detecte y se arregle aquí.</p>'
-      : '<ul class="fwlessons">' + FW.lessons.slice(0, 8).map(function(l){ return "<li>" + esc(l) + "</li>"; }).join("") + "</ul>";
-  }
-
-  function fwNote(msg){
-    var n = document.getElementById("fwNote");
-    n.textContent = msg;
-    n.classList.add("show");
-    setTimeout(function(){ n.classList.remove("show"); }, 6000);
-  }
-
-  document.getElementById("fwToggle").addEventListener("click", function(){
-    FW.on = !FW.on;
-    FW.state.on = FW.on;
-    if (FW.on){
-      addLog("<b>Cortafuegos ACTIVADO:</b> El Corrector empieza a vigilar todas las mesas. Lo raro irá a la zona de revisión.");
-      firewallSweep();
-      fwNote("Cortafuegos activado: El Corrector ya está vigilando.");
-    } else {
-      addLog("<b>Cortafuegos APAGADO:</b> El Corrector deja de vigilar; lo raro que pase no se detectará.");
-      fwNote("Cortafuegos apagado.");
-    }
-    renderFirewall();
-  });
-  document.getElementById("fwScan").addEventListener("click", function(){
-    if (!FW.on){ fwNote("El cortafuegos está apagado: actívalo primero con el botón dorado."); return; }
-    var before = FW.review.length;
-    firewallSweep();
-    fwNote(FW.review.length > before
-      ? "Pasada hecha: hay cosas nuevas en la zona de revisión."
-      : "Pasada hecha: nada raro nuevo en las mesas.");
-  });
-  document.getElementById("fwReview").addEventListener("click", function(ev){
-    var t = ev.target;
-    if (!(t instanceof HTMLElement)) return;
-    var act = t.getAttribute("data-fw");
-    if (!act) return;
-    var rid = parseInt(t.getAttribute("data-rid"), 10);
-    var item = null;
-    FW.review.forEach(function(r){ if (r.rid === rid) item = r; });
-    if (!item) return;
-    if (act === "fix") fwFix(item); else fwDismiss(item);
-  });
-  setInterval(function(){ if (FW.on) firewallSweep(); }, 6000);
 
   renderFloor();
   renderLog();
